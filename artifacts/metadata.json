@@ -1,0 +1,256 @@
+{
+  "created_at_utc": "2026-12-31T10:01:45.719591+00:00",
+  "dataset_source": "OpenML house_prices v1 (Ames Housing, 2006\u20132010)",
+  "historical_disclaimer": "Educational Property Valuation Tool: This model is trained on the historical Ames Housing dataset (residential property sales in Ames, Iowa from 2006\u20132010). Estimates reflect historical patterns only and do NOT represent current real-estate market values or formal appraisals.",
+  "target_column": "SalePrice",
+  "target_train_summary": {
+    "min": 34900.0,
+    "median": 165000.0,
+    "mean": 181441.5419520548,
+    "max": 745000.0,
+    "std": 77263.58386222839
+  },
+  "random_state": 42,
+  "test_size": 0.2,
+  "cv_folds": 5,
+  "numeric_features": [
+    "LotArea",
+    "OverallQual",
+    "OverallCond",
+    "YearBuilt",
+    "YearRemodAdd",
+    "TotalBsmtSF",
+    "GrLivArea",
+    "FullBath",
+    "HalfBath",
+    "BedroomAbvGr",
+    "TotRmsAbvGrd",
+    "Fireplaces",
+    "GarageCars",
+    "GarageArea"
+  ],
+  "categorical_features": [
+    "Neighborhood",
+    "HouseStyle",
+    "KitchenQual",
+    "ExterQual"
+  ],
+  "all_features": [
+    "LotArea",
+    "OverallQual",
+    "OverallCond",
+    "YearBuilt",
+    "YearRemodAdd",
+    "TotalBsmtSF",
+    "GrLivArea",
+    "FullBath",
+    "HalfBath",
+    "BedroomAbvGr",
+    "TotRmsAbvGrd",
+    "Fireplaces",
+    "GarageCars",
+    "GarageArea",
+    "Neighborhood",
+    "HouseStyle",
+    "KitchenQual",
+    "ExterQual"
+  ],
+  "feature_labels": {
+    "LotArea": "Lot Area (sq ft)",
+    "OverallQual": "Overall Quality (1\u201310)",
+    "OverallCond": "Overall Condition (1\u201310)",
+    "YearBuilt": "Year Built",
+    "YearRemodAdd": "Year Remodeled",
+    "TotalBsmtSF": "Basement Area (sq ft)",
+    "GrLivArea": "Living Area Above Grade (sq ft)",
+    "FullBath": "Full Bathrooms",
+    "HalfBath": "Half Bathrooms",
+    "BedroomAbvGr": "Bedrooms Above Grade",
+    "TotRmsAbvGrd": "Total Rooms Above Grade",
+    "Fireplaces": "Fireplaces",
+    "GarageCars": "Garage Capacity (cars)",
+    "GarageArea": "Garage Area (sq ft)",
+    "Neighborhood": "Neighborhood",
+    "HouseStyle": "House Style",
+    "KitchenQual": "Kitchen Quality",
+    "ExterQual": "Exterior Quality"
+  },
+  "numeric_stats": {
+    "LotArea": {
+      "min": 1300.0,
+      "p01": 1680.0,
+      "median": 9600.0,
+      "mean": 10689.642123287671,
+      "p99": 41910.9799999996,
+      "max": 215245.0
+    },
+    "OverallQual": {
+      "min": 1.0,
+      "p01": 3.0,
+      "median": 6.0,
+      "mean": 6.1215753424657535,
+      "p99": 10.0,
+      "max": 10.0
+    },
+    "OverallCond": {
+      "min": 1.0,
+      "p01": 3.0,
+      "median": 5.0,
+      "mean": 5.584760273972603,
+      "p99": 9.0,
+      "max": 9.0
+    },
+    "YearBuilt": {
+      "min": 1872.0,
+      "p01": 1892.67,
+      "median": 1972.0,
+      "mean": 1970.9657534246576,
+      "p99": 2009.0,
+      "max": 2010.0
+    },
+    "YearRemodAdd": {
+      "min": 1950.0,
+      "p01": 1950.0,
+      "median": 1994.0,
+      "mean": 1984.8972602739725,
+      "p99": 2009.0,
+      "max": 2010.0
+    },
+    "TotalBsmtSF": {
+      "min": 0.0,
+      "p01": 0.0,
+      "median": 997.5,
+      "mean": 1061.771404109589,
+      "p99": 2141.6099999999988,
+      "max": 6110.0
+    },
+    "GrLivArea": {
+      "min": 334.0,
+      "p01": 716.04,
+      "median": 1473.0,
+      "mean": 1527.4015410958905,
+      "p99": 3203.239999999998,
+      "max": 5642.0
+    },
+    "FullBath": {
+      "min": 0.0,
+      "p01": 1.0,
+      "median": 2.0,
+      "mean": 1.577054794520548,
+      "p99": 3.0,
+      "max": 3.0
+    },
+    "HalfBath": {
+      "min": 0.0,
+      "p01": 0.0,
+      "median": 0.0,
+      "mean": 0.3818493150684932,
+      "p99": 1.0,
+      "max": 2.0
+    },
+    "BedroomAbvGr": {
+      "min": 0.0,
+      "p01": 1.0,
+      "median": 3.0,
+      "mean": 2.8904109589041096,
+      "p99": 5.0,
+      "max": 8.0
+    },
+    "TotRmsAbvGrd": {
+      "min": 2.0,
+      "p01": 3.0,
+      "median": 6.0,
+      "mean": 6.561643835616438,
+      "p99": 11.0,
+      "max": 14.0
+    },
+    "Fireplaces": {
+      "min": 0.0,
+      "p01": 0.0,
+      "median": 1.0,
+      "mean": 0.6181506849315068,
+      "p99": 2.0,
+      "max": 3.0
+    },
+    "GarageCars": {
+      "min": 0.0,
+      "p01": 0.0,
+      "median": 2.0,
+      "mean": 1.7816780821917808,
+      "p99": 3.0,
+      "max": 4.0
+    },
+    "GarageArea": {
+      "min": 0.0,
+      "p01": 0.0,
+      "median": 482.0,
+      "mean": 476.2739726027397,
+      "p99": 976.909999999998,
+      "max": 1418.0
+    }
+  },
+  "categorical_options": {
+    "Neighborhood": [
+      "Blmngtn",
+      "Blueste",
+      "BrDale",
+      "BrkSide",
+      "ClearCr",
+      "CollgCr",
+      "Crawfor",
+      "Edwards",
+      "Gilbert",
+      "IDOTRR",
+      "MeadowV",
+      "Mitchel",
+      "NAmes",
+      "NPkVill",
+      "NWAmes",
+      "NoRidge",
+      "NridgHt",
+      "OldTown",
+      "SWISU",
+      "Sawyer",
+      "SawyerW",
+      "Somerst",
+      "StoneBr",
+      "Timber",
+      "Veenker"
+    ],
+    "HouseStyle": [
+      "1.5Fin",
+      "1.5Unf",
+      "1Story",
+      "2.5Fin",
+      "2.5Unf",
+      "2Story",
+      "SFoyer",
+      "SLvl"
+    ],
+    "KitchenQual": [
+      "Ex",
+      "Fa",
+      "Gd",
+      "TA"
+    ],
+    "ExterQual": [
+      "Ex",
+      "Fa",
+      "Gd",
+      "TA"
+    ]
+  },
+  "categorical_modes": {
+    "Neighborhood": "NAmes",
+    "HouseStyle": "1Story",
+    "KitchenQual": "TA",
+    "ExterQual": "TA"
+  },
+  "selected_model_key": "random_forest",
+  "model_display_names": {
+    "linear_regression": "Linear Regression (Baseline)",
+    "ridge_regression": "Ridge Regression (Regularized Linear)",
+    "random_forest": "Random Forest Regressor"
+  },
+  "ridge_selected_alpha": 5.0
+}
